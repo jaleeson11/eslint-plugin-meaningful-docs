@@ -1,0 +1,52 @@
+{
+  "name": "eslint-plugin-meaningful-docs",
+  "version": "1.0.0",
+  "description": "ESLint plugin to detect and auto-fix AI-generated documentation patterns",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src tests",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "eslint-plugin",
+    "documentation",
+    "jsdoc",
+    "ai",
+    "comments",
+    "typescript"
+  ],
+  "author": "jaleeson11",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaleeson11/eslint-plugin-meaningful-docs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jaleeson11/eslint-plugin-meaningful-docs/issues"
+  },
+  "homepage": "https://github.com/jaleeson11/eslint-plugin-meaningful-docs#readme",
+  "peerDependencies": {
+    "eslint": ">=8.0.0"
+  },
+  "devDependencies": {
+    "@types/eslint": "^8.56.0",
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/rule-tester": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
